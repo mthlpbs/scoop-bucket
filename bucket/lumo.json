@@ -1,12 +1,12 @@
 {
-    "version": "2026.1221.2",
+    "version": "2026.1229.1",
     "description": "A desktop island for music, focus and quick tools on Windows.",
     "homepage": "https://github.com/mthlpbs/Lumo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mthlpbs/Lumo/releases/download/2026.1221.2/Lumo-2026.1221.2-portable.zip",
-            "hash": "5ecc1b368366988d057e102c6fc8ee5836c7e5f1e8659f5fbc281bdb723bfc2f"
+            "url": "https://github.com/mthlpbs/Lumo/releases/download/2026.1229.1/Lumo-2026.1229.1-portable.zip",
+            "hash": "993d5eddbb92578fa5a7b832f528f4a4760e120bacbc715e9121c1d7bd781c7a"
         }
     },
     "extract_dir": "Lumo",
